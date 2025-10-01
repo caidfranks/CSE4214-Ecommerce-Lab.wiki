@@ -1,1 +1,0 @@
-This will be the home of all diagrams created for Sprint 2.
