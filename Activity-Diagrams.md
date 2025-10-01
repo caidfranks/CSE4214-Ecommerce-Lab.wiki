@@ -1,1 +1,0 @@
-Home for all activity diagrams created in sprint 2.
