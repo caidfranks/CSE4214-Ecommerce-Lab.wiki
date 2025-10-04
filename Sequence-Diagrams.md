@@ -76,7 +76,7 @@ Create, Modify, and Remove Listings [Vendor Feature 3.3.2 Create, Modify, and Re
 View and Act on Invoices [Vendor Feature 3.3.3 View and Act on Invoices User Story 1-4]
 
 
-<img width="881" height="972" alt="Manage Returns - Vendor Sequence drawio" src="https://github.com/user-attachments/assets/d9fe7d9b-7106-435e-a742-a82ce7d0bac6" />
+<img width="881" height="972" alt="Manage Returns - Vendor Sequence drawio" src="https://github.com/user-attachments/assets/3f90eb44-ae94-4b2b-923f-4e708a305b7e" />
 
 Manage Returns [Vendor Feature 3.3.4 Manage Returns 1-2]
 
