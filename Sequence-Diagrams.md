@@ -61,17 +61,17 @@ View Order History [Customer Feature 3.2.7 View Order History User Story 1]
 Start a Return [Customer Feature 3.2.8 Make Returns User Story 1]
 
 
-<img width="951" height="844" alt="Vendor Sign Up - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/e8f226a0-c646-4481-aeff-d5e84fdc0be5" />
+<img width="951" height="844" alt="Vendor Sign Up - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/491d1fb0-1b73-4a85-9d46-52c84286fb77" />
 
 Sign up as a Vendor [Vendor Feature 3.3.1 Vendor Sign Up User Story 1-3]
 
 
-<img width="1011" height="1784" alt="Create, Modify, Remove Listings - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/7c61e2b1-7c62-404b-9fe2-8ed3f8cfcb51" />
+<img width="1011" height="1784" alt="Create, Modify, Remove Listings - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/2c985f1c-25dd-4ccc-b3f2-67ce8808ad11" />
 
 Create, Modify, and Remove Listings [Vendor Feature 3.3.2 Create, Modify, and Remove Listings User Story 1-4]
 
 
-<img width="951" height="1015" alt="View and Act on Invoice - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/650116d5-8153-410f-b7c6-fe42dbd429c0" />
+<img width="951" height="1015" alt="View and Act on Invoice - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/bef0f0e7-5178-4a06-b4b5-da0290081d38" />
 
 View and Act on Invoices [Vendor Feature 3.3.3 View and Act on Invoices User Story 1-4]
 
@@ -91,31 +91,31 @@ Add and Edit Banking Info [Vendor Feature 3.3.5 Add/Edit Banking Info User Stori
 View and Edit Account Info [Vendor Feature 3.3.6 View/Edit Account Information User Stories 1-2]
 
 
-<img width="811" height="748" alt="Create Additional Admin Accounts - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/2def3513-781d-4a80-bd20-345e455b4ce5" />
+<img width="811" height="748" alt="Create Addditional Admin Accounts - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/267ef8b1-4a95-46c6-81b0-3e77f5c5566f" />
 
 Create Additional Admin Accounts [Administrator Feature 3.4.1 Create Additional Admin Accounts User Story 1]
 
 
-<img width="922" height="1051" alt="Approve/Deny Listings - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/16a80a5e-8f6e-4874-9f72-2b82f5818b1a" />
+<img width="922" height="1051" alt="ApproveDeny Listings - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/0737839a-142f-4497-b98c-3a6d84fc7859" />
 
 Approve or Deny Listings [Administrator Feature 3.4.2 Approve/Deny Listings User Story 1-3]
 
 
-<img width="922" height="981" alt="ApproveDeny Vendors  - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/98a2d939-09ee-4bd8-80ae-adf2826f2139" />
+<img width="922" height="981" alt="ApproveDeny Vendors  - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/d4295404-89d3-49e4-8bf8-f32aa5f8fa10" />
 
 Approve or Deny Vendors [Administrator Feature 3.4.3 Approve/Deny Vendors User Story 1-4]
 
 
-<img width="721" height="387" alt="View Action Logs - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/3f554531-b076-4f3a-b16e-4278eda935e0" />
+<img width="721" height="387" alt="View Action Logs - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/01934c44-eefe-47dd-aaa0-2590b656fea9" />
 
 View Action Logs [Administrator Feature 3.4.4 View Action Logs User Story 1-2]
 
 
-<img width="831" height="612" alt="Take Down Listings - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/c7430ea3-e019-4a92-9d9d-5dba2575b512" />
+<img width="831" height="612" alt="Take Down Listings - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/e4346d4c-5f02-4b51-9b87-d8f702e65ad4" />
 
 Take Down Listings [Administrator Feature 3.4.5 Take Down Listings User Story 1]
 
 
-<img width="1081" height="1167" alt="Ban User - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/73dc892c-0ca2-4b93-813d-8c953241fe7e" />
+<img width="1081" height="1167" alt="Ban User - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/fa4a372b-f006-4469-958a-ac64eaccb870" />
 
 Ban Users [Administrator Feature 3.4.6 Ban Users User Story 1-2]
