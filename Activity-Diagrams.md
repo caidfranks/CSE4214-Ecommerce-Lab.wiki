@@ -57,3 +57,24 @@ Take Down a Listing [Administrator Feature 3.4.5 Take Down Listings User Story 1
 <img width="622" height="472" alt="Ban Users - Admin - Activity drawio" src="https://github.com/user-attachments/assets/f387ab92-3d5f-44b1-8f26-24c23bc17216" />
 
 Ban Users [Administrator Feature 3.4.6 Ban Users User Stories 1-2]
+
+
+<img width="599" height="417" alt="SE Browse Products FSM drawio" src="https://github.com/user-attachments/assets/74732d47-e231-4eba-8ed8-6a262f1fd9bf" />
+
+Browse Products [Customer Feature 3.2.2 Browse Products User Stories 1-2 + 3.2.2.3 Go to Next Page User Story 1 + Customer Feature 3.2.2.1 Filter Products User Story 1 + Customer Feature 3.2.3 Search Products User Stories 1-2]
+
+
+<img width="652" height="547" alt="SE Buy Product FSM drawio" src="https://github.com/user-attachments/assets/94608839-5484-4896-82a6-3f0f4795b370" />
+
+Buy Product [Customer Feature 3.2.2.3 View Product Listing User Story 1 + Customer Feature 3.2.4 Add to Cart User Story 1 + Customer Feature 3.2.6 Checkout User Story 1 + Vendor Feature 3.3.3 View and Act on Invoices User Stories 1-4]
+
+
+<img width="640" height="410" alt="SE Login FSM drawio" src="https://github.com/user-attachments/assets/fd856d6e-3f1a-40e2-9e79-962afe8078fd" />
+
+Login [Universal Feature 3.1.1 Login User Stories 1-4 + Universal Feature 3.1.1 Log Out User Story 1 + Customer Feature 3.2.1 Customer Sign Up User Stories 1-4 + Vendor Feature 3.3.1 Vendor Sign Up User Stories 1-3]
+
+
+<img width="612" height="437" alt="SE Returns FSM drawio" src="https://github.com/user-attachments/assets/5983dd60-565b-4824-a24f-797923ce15e3" />
+
+
+Returns [Customer Feature 3.2.7 View Order History User Story 1 + Customer Feature 3.2.8 Make Returns User Story 1 + Vendor Feature 3.3.4 Manage Returns User Stories 1-2]
