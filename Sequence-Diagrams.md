@@ -1,5 +1,3 @@
-<img width="609" height="943" alt="User Login - Universal - Sequence drawio" src="https://github.com/user-attachments/assets/71777090-c7e1-4798-97c9-8964da5c1432" />
-
 User Login [Universal Feature 3.1.1 Login User Stories 1-4]
 
 
@@ -63,6 +61,26 @@ View Order History [Customer Feature 3.2.7 View Order History User Story 1]
 Start a Return [Customer Feature 3.2.8 Make Returns User Story 1]
 
 
+<img width="951" height="844" alt="Vendor Sign Up - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/e8f226a0-c646-4481-aeff-d5e84fdc0be5" />
+
+Sign up as a Vendor [Vendor Feature 3.3.1 Vendor Sign Up User Story 1-3]
+
+
+<img width="1011" height="1784" alt="Create, Modify, Remove Listings - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/7c61e2b1-7c62-404b-9fe2-8ed3f8cfcb51" />
+
+Create, Modify, and Remove Listings [Vendor Feature 3.3.2 Create, Modify, and Remove Listings User Story 1-4]
+
+
+<img width="951" height="1015" alt="View and Act on Invoice - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/650116d5-8153-410f-b7c6-fe42dbd429c0" />
+
+View and Act on Invoices [Vendor Feature 3.3.3 View and Act on Invoices User Story 1-4]
+
+
+<img width="881" height="972" alt="Manage Returns - Vendor Sequence drawio" src="https://github.com/user-attachments/assets/d9fe7d9b-7106-435e-a742-a82ce7d0bac6" />
+
+Manage Returns [Vendor Feature 3.3.4 Manage Returns 1-2]
+
+
 <img width="616" height="918" alt="Edit and Add Banking Info - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/b1b809eb-0a32-41d0-b45b-9d97e635c7aa" />
 
 Add and Edit Banking Info [Vendor Feature 3.3.5 Add/Edit Banking Info User Stories 1-2]
@@ -71,3 +89,33 @@ Add and Edit Banking Info [Vendor Feature 3.3.5 Add/Edit Banking Info User Stori
 <img width="638" height="934" alt="View and Edit Account Info - Vendor - Sequence drawio" src="https://github.com/user-attachments/assets/cec167e6-68b5-4180-9265-d052d219621f" />
 
 View and Edit Account Info [Vendor Feature 3.3.6 View/Edit Account Information User Stories 1-2]
+
+
+<img width="811" height="748" alt="Create Additional Admin Accounts - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/2def3513-781d-4a80-bd20-345e455b4ce5" />
+
+Create Additional Admin Accounts [Administrator Feature 3.4.1 Create Additional Admin Accounts User Story 1]
+
+
+<img width="922" height="1051" alt="Approve/Deny Listings - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/16a80a5e-8f6e-4874-9f72-2b82f5818b1a" />
+
+Approve or Deny Listings [Administrator Feature 3.4.2 Approve/Deny Listings User Story 1-3]
+
+
+<img width="922" height="981" alt="ApproveDeny Vendors  - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/98a2d939-09ee-4bd8-80ae-adf2826f2139" />
+
+Approve or Deny Vendors [Administrator Feature 3.4.3 Approve/Deny Vendors User Story 1-4]
+
+
+<img width="721" height="387" alt="View Action Logs - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/3f554531-b076-4f3a-b16e-4278eda935e0" />
+
+View Action Logs [Administrator Feature 3.4.4 View Action Logs User Story 1-2]
+
+
+<img width="831" height="612" alt="Take Down Listings - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/c7430ea3-e019-4a92-9d9d-5dba2575b512" />
+
+Take Down Listings [Administrator Feature 3.4.5 Take Down Listings User Story 1]
+
+
+<img width="1081" height="1167" alt="Ban User - Admin - Sequence drawio" src="https://github.com/user-attachments/assets/73dc892c-0ca2-4b93-813d-8c953241fe7e" />
+
+Ban Users [Administrator Feature 3.4.6 Ban Users User Story 1-2]
